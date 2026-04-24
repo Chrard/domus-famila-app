@@ -1,0 +1,10 @@
+{
+  "name": "homepath",
+  "private": true,
+  "packageManager": "pnpm@9.12.3",
+  "scripts": {
+    "dev:api": "pnpm --filter @homepath/api dev",
+    "dev:mobile": "pnpm --filter @homepath/mobile start",
+    "dev:portal": "pnpm --filter @homepath/advisor-portal dev"
+  }
+}
